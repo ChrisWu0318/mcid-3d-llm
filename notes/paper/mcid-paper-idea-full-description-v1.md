@@ -15,10 +15,13 @@ sources:
   - "https://arxiv.org/abs/2604.24764"
   - "https://arxiv.org/abs/2605.18162"
   - "https://arxiv.org/abs/2605.18365"
-status: active
+status: superseded
+superseded_by: "[[acps-mcid-revised-paper-idea-v2]]"
 ---
 
 # MCID 论文 Idea 完整描述 v1
+
+> 状态：此版本已被 [[acps-mcid-revised-paper-idea-v2]] 取代。保留本文件作为历史版本和旧公式来源。
 
 配套校验 prompt：[[mcid-idea-strict-review-prompt-v1]]
 

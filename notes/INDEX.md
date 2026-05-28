@@ -2,11 +2,17 @@
 
 ## Paper
 
+- [[acps-mcid-revised-paper-idea-v2]]
+- [[mcid-review-response-and-decision-v1]]
 - [[mcid-paper-idea-full-description-v1]]
 - [[mcid-idea-strict-review-prompt-v1]]
 - [[metric-causal-information-defect-core-formula]]
 - [[metric-causal-world-operator-theory-closed-loop]]
 - [[verifiable-3d-world-operator-paper-proposal-v1]]
+
+## Reviews
+
+- [[mcid-strict-review-result-v1]]
 
 ## Experiments
 

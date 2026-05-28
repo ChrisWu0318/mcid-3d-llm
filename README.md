@@ -14,6 +14,9 @@ This repository tracks the research notes, experiment plans, and code for the MC
 
 ## Current Core Documents
 
+- `notes/paper/acps-mcid-revised-paper-idea-v2.md`
+- `notes/paper/mcid-review-response-and-decision-v1.md`
+- `notes/reviews/mcid-strict-review-result-v1.md`
 - `notes/paper/mcid-paper-idea-full-description-v1.md`
 - `notes/paper/mcid-idea-strict-review-prompt-v1.md`
 - `notes/paper/metric-causal-information-defect-core-formula.md`
@@ -24,6 +27,6 @@ This repository tracks the research notes, experiment plans, and code for the MC
 
 The project should not be treated as valid until it passes three checks:
 
-1. MCID identifies failures that strong token or depth-token baselines cannot already explain.
-2. Reducing empirical MCID improves action-relevant 3D/video outcomes, not only a proxy metric.
-3. The method beats simpler geometry-aware baselines under the same data and compute budget.
+1. ACPS identifies failures that strong token, PVI, depth-probe, and geometry-aware baselines cannot already explain.
+2. Reducing empirical ACPS improves action-relevant 3D outcomes under held-out evaluation, not only a proxy metric.
+3. The method beats simpler depth/geometry baselines under the same data and compute budget.
