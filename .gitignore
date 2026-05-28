@@ -1,0 +1,36 @@
+.DS_Store
+.obsidian/workspace*.json
+.obsidian/cache/
+.trash/
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large or generated research artifacts
+data/raw/
+data/interim/
+data/processed/
+outputs/
+checkpoints/
+wandb/
+mlruns/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Secrets
+.env
+.env.*
+!.env.example
